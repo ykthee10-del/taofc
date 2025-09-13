@@ -1,0 +1,1069 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>タイ古式マッサージ×メンズエステ フランチャイズ募集 - 毎月20万円の安定収益！</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Hiragino Kaku Gothic ProN', 'Hiragino Sans', Meiryo, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            overflow-x: hidden;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        .cta-button {
+            display: inline-block;
+            background: linear-gradient(135deg, #ff6b6b, #ee5a24);
+            color: white;
+            text-decoration: none;
+            padding: 18px 40px;
+            border-radius: 50px;
+            font-size: 1.2rem;
+            font-weight: bold;
+            box-shadow: 0 10px 30px rgba(255, 107, 107, 0.3);
+            transition: all 0.3s ease;
+            text-align: center;
+            animation: pulse 2s ease-in-out infinite;
+        }
+
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+        }
+
+        .cta-button:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 15px 40px rgba(255, 107, 107, 0.4);
+        }
+
+        /* 1. ファーストビュー結論 */
+        .hero {
+            background: linear-gradient(135deg, #2c3e50 0%, #34495e 100%);
+            color: white;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><defs><pattern id="grid" width="10" height="10" patternUnits="userSpaceOnUse"><path d="M 10 0 L 0 0 0 10" fill="none" stroke="rgba(255,255,255,0.05)" stroke-width="0.5"/></pattern></defs><rect width="100" height="100" fill="url(%23grid)"/></svg>');
+            animation: float 20s ease-in-out infinite;
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0px) rotate(0deg); }
+            50% { transform: translateY(-20px) rotate(1deg); }
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 2;
+            animation: slideInUp 1s ease-out;
+        }
+
+        @keyframes slideInUp {
+            from {
+                opacity: 0;
+                transform: translateY(50px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .hero-badge {
+            background: linear-gradient(135deg, #e74c3c, #c0392b);
+            padding: 10px 25px;
+            border-radius: 25px;
+            font-size: 1rem;
+            margin-bottom: 1.5rem;
+            display: inline-block;
+            font-weight: bold;
+        }
+
+        .hero h1 {
+            font-size: 3.5rem;
+            font-weight: 900;
+            margin-bottom: 1rem;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+
+        .hero .subtitle {
+            font-size: 1.3rem;
+            margin-bottom: 2rem;
+            opacity: 0.9;
+            line-height: 1.8;
+        }
+
+        .hero-stats {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 2rem;
+            margin: 3rem 0;
+            padding: 2.5rem;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 20px;
+            backdrop-filter: blur(10px);
+        }
+
+        .hero-stat {
+            text-align: center;
+        }
+
+        .hero-stat-number {
+            font-size: 2.5rem;
+            font-weight: 900;
+            color: #e74c3c;
+            display: block;
+        }
+
+        .hero-stat-label {
+            font-size: 0.9rem;
+            opacity: 0.8;
+            margin-top: 0.5rem;
+        }
+
+        /* 2. 問題提起 */
+        .problems {
+            padding: 100px 0;
+            background: linear-gradient(45deg, #e74c3c, #c0392b);
+            color: white;
+            text-align: center;
+        }
+
+        .problems h2 {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+
+        .problems .section-subtitle {
+            font-size: 1.2rem;
+            opacity: 0.9;
+            margin-bottom: 3rem;
+        }
+
+        .problems-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 2rem;
+            margin-bottom: 3rem;
+        }
+
+        .problem-item {
+            background: rgba(255, 255, 255, 0.1);
+            padding: 2.5rem;
+            border-radius: 20px;
+            backdrop-filter: blur(10px);
+            transition: all 0.3s ease;
+        }
+
+        .problem-item:hover {
+            transform: translateY(-5px);
+            background: rgba(255, 255, 255, 0.15);
+        }
+
+        .problem-icon {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+        }
+
+        .problem-item h3 {
+            font-size: 1.4rem;
+            margin-bottom: 1rem;
+        }
+
+        /* 3. 解決策 */
+        .solution {
+            padding: 100px 0;
+            background: linear-gradient(45deg, #f8f9ff, #e8f4fd);
+        }
+
+        .solution h2 {
+            text-align: center;
+            font-size: 2.5rem;
+            color: #2c3e50;
+            margin-bottom: 1rem;
+        }
+
+        .solution .section-subtitle {
+            text-align: center;
+            font-size: 1.3rem;
+            color: #e74c3c;
+            margin-bottom: 3rem;
+            font-weight: bold;
+        }
+
+        .solution-highlight {
+            background: linear-gradient(135deg, #2c3e50, #34495e);
+            color: white;
+            padding: 3rem;
+            border-radius: 20px;
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+
+        .solution-highlight h3 {
+            font-size: 2rem;
+            margin-bottom: 1rem;
+            color: #e74c3c;
+        }
+
+        .solution-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 3rem;
+            margin-bottom: 3rem;
+        }
+
+        .solution-card {
+            background: white;
+            padding: 3rem;
+            border-radius: 20px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.1);
+            transition: all 0.3s ease;
+            position: relative;
+        }
+
+        .solution-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 5px;
+            background: linear-gradient(135deg, #e74c3c, #c0392b);
+            border-radius: 20px 20px 0 0;
+        }
+
+        .solution-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 30px 80px rgba(0, 0, 0, 0.15);
+        }
+
+        .solution-icon {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+        }
+
+        .solution-card h3 {
+            font-size: 1.5rem;
+            color: #2c3e50;
+            margin-bottom: 1rem;
+        }
+
+        .benefit-highlight {
+            background: linear-gradient(135deg, #e74c3c, #c0392b);
+            color: white;
+            padding: 0.7rem 1.2rem;
+            border-radius: 25px;
+            font-size: 0.9rem;
+            margin-top: 1rem;
+            display: inline-block;
+            font-weight: bold;
+        }
+
+        /* 4. 口コミ */
+        .testimonials {
+            padding: 100px 0;
+            background: #2c3e50;
+            color: white;
+        }
+
+        .testimonials h2 {
+            text-align: center;
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .testimonials .section-subtitle {
+            text-align: center;
+            font-size: 1.2rem;
+            opacity: 0.8;
+            margin-bottom: 3rem;
+        }
+
+        .testimonials-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(380px, 1fr));
+            gap: 2.5rem;
+            margin-bottom: 3rem;
+        }
+
+        .testimonial-card {
+            background: rgba(255, 255, 255, 0.1);
+            padding: 3rem;
+            border-radius: 20px;
+            backdrop-filter: blur(10px);
+            position: relative;
+            transition: all 0.3s ease;
+        }
+
+        .testimonial-card:hover {
+            transform: translateY(-5px);
+            background: rgba(255, 255, 255, 0.15);
+        }
+
+        .testimonial-card::before {
+            content: '"';
+            font-size: 4rem;
+            position: absolute;
+            top: 10px;
+            left: 20px;
+            color: #e74c3c;
+            opacity: 0.3;
+        }
+
+        .testimonial-content {
+            margin-bottom: 1.5rem;
+            font-style: italic;
+            line-height: 1.8;
+            font-size: 1rem;
+        }
+
+        .testimonial-author {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        .author-avatar {
+            width: 60px;
+            height: 60px;
+            background: linear-gradient(135deg, #e74c3c, #c0392b);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+            font-weight: bold;
+        }
+
+        .author-info h4 {
+            margin-bottom: 0.3rem;
+            font-size: 1.1rem;
+        }
+
+        .author-info .business-info {
+            font-size: 0.9rem;
+            opacity: 0.8;
+            margin-bottom: 0.5rem;
+        }
+
+        .revenue-highlight {
+            background: #e74c3c;
+            color: white;
+            padding: 0.4rem 1rem;
+            border-radius: 15px;
+            font-size: 0.8rem;
+            font-weight: bold;
+            display: inline-block;
+        }
+
+        /* 5. 強み */
+        .strengths {
+            padding: 100px 0;
+            background: linear-gradient(135deg, #27ae60 0%, #229954 100%);
+            color: white;
+        }
+
+        .strengths h2 {
+            text-align: center;
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .strengths .section-subtitle {
+            text-align: center;
+            font-size: 1.2rem;
+            opacity: 0.9;
+            margin-bottom: 3rem;
+        }
+
+        .strengths-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-bottom: 3rem;
+        }
+
+        .strength-card {
+            background: rgba(255, 255, 255, 0.15);
+            padding: 3rem;
+            border-radius: 20px;
+            backdrop-filter: blur(10px);
+            text-align: center;
+            transition: all 0.3s ease;
+        }
+
+        .strength-card:hover {
+            transform: translateY(-5px);
+            background: rgba(255, 255, 255, 0.2);
+        }
+
+        .strength-number {
+            font-size: 3rem;
+            font-weight: 900;
+            color: #f39c12;
+            margin-bottom: 0.5rem;
+            display: block;
+        }
+
+        .strength-title {
+            font-size: 1.4rem;
+            margin-bottom: 1rem;
+            font-weight: bold;
+        }
+
+        /* 6. 最終申し込み */
+        .final-cta {
+            padding: 100px 0;
+            background: linear-gradient(135deg, #2c3e50 0%, #34495e 100%);
+            color: white;
+            text-align: center;
+        }
+
+        .final-cta h2 {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+        }
+
+        .urgency {
+            background: #e74c3c;
+            color: white;
+            padding: 1.2rem 3rem;
+            border-radius: 50px;
+            font-size: 1.2rem;
+            margin: 2rem 0;
+            display: inline-block;
+            animation: blink 2s ease-in-out infinite;
+            font-weight: bold;
+        }
+
+        @keyframes blink {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0.8; }
+        }
+
+        .investment-breakdown {
+            background: rgba(255, 255, 255, 0.1);
+            padding: 3rem;
+            border-radius: 20px;
+            backdrop-filter: blur(10px);
+            margin: 3rem auto;
+            max-width: 600px;
+        }
+
+        .investment-breakdown h3 {
+            font-size: 1.8rem;
+            margin-bottom: 2rem;
+            color: #f39c12;
+        }
+
+        .investment-item {
+            display: flex;
+            justify-content: space-between;
+            padding: 0.8rem 0;
+            border-bottom: 1px solid rgba(255,255,255,0.1);
+        }
+
+        .investment-total {
+            font-size: 1.3rem;
+            font-weight: bold;
+            color: #e74c3c;
+            margin-top: 1rem;
+            padding-top: 1rem;
+            border-top: 2px solid rgba(255,255,255,0.2);
+        }
+
+        .guarantee {
+            background: rgba(39, 174, 96, 0.2);
+            padding: 2.5rem;
+            border-radius: 20px;
+            backdrop-filter: blur(10px);
+            margin: 3rem 0;
+            border: 2px solid rgba(39, 174, 96, 0.3);
+        }
+
+        .guarantee h3 {
+            font-size: 1.6rem;
+            margin-bottom: 1rem;
+            color: #27ae60;
+        }
+
+        /* Contact Form */
+        .contact-form {
+            max-width: 600px;
+            margin: 3rem auto;
+            background: rgba(255, 255, 255, 0.1);
+            padding: 3rem;
+            border-radius: 20px;
+            backdrop-filter: blur(10px);
+        }
+
+        .form-group {
+            margin-bottom: 1.5rem;
+            text-align: left;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 0.5rem;
+            font-weight: bold;
+        }
+
+        .form-group input,
+        .form-group select,
+        .form-group textarea {
+            width: 100%;
+            padding: 1rem;
+            border: 2px solid rgba(255, 255, 255, 0.3);
+            border-radius: 10px;
+            font-size: 1rem;
+            background: rgba(255, 255, 255, 0.9);
+            color: #333;
+            transition: all 0.3s ease;
+        }
+
+        .form-group input:focus,
+        .form-group select:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: #e74c3c;
+            box-shadow: 0 0 0 3px rgba(231, 76, 60, 0.2);
+        }
+
+        .form-submit {
+            background: linear-gradient(135deg, #e74c3c, #c0392b);
+            color: white;
+            border: none;
+            padding: 1.5rem 3rem;
+            border-radius: 50px;
+            font-size: 1.3rem;
+            font-weight: bold;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            width: 100%;
+        }
+
+        .form-submit:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 15px 40px rgba(231, 76, 60, 0.4);
+        }
+
+        /* Footer */
+        .footer {
+            background: #1a252f;
+            color: white;
+            text-align: center;
+            padding: 2rem 0;
+        }
+
+        /* Section spacing */
+        .section-cta {
+            text-align: center;
+            margin-top: 3rem;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 2.3rem;
+            }
+            
+            .hero-stats {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 1rem;
+            }
+            
+            .problems-grid,
+            .solution-grid,
+            .testimonials-grid,
+            .strengths-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .final-cta h2 {
+                font-size: 2rem;
+            }
+
+            .investment-breakdown {
+                margin: 2rem 1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- 1. ファーストビュー結論 -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-badge">🔥 業界唯一のニッチモデル</div>
+                <h1>タイ古式マッサージ<br>×メンズエステ<br>完全投資型FC</h1>
+                <p class="subtitle">
+                    運営は全て本部が代行！毎月20万円の安定収益を実現<br>
+                    自己資金100万円から始められる資格不要のビジネス<br>
+                    <strong>競合がいないニッチ市場で確実に稼ぐ</strong>
+                </p>
+                
+                <div class="hero-stats">
+                    <div class="hero-stat">
+                        <span class="hero-stat-number">20万円</span>
+                        <span class="hero-stat-label">毎月の営業利益</span>
+                    </div>
+                    <div class="hero-stat">
+                        <span class="hero-stat-number">15ヶ月</span>
+                        <span class="hero-stat-label">投資回収期間</span>
+                    </div>
+                    <div class="hero-stat">
+                        <span class="hero-stat-number">11店舗</span>
+                        <span class="hero-stat-label">全店舗初月黒字</span>
+                    </div>
+                    <div class="hero-stat">
+                        <span class="hero-stat-number">100%</span>
+                        <span class="hero-stat-label">本部運営代行</span>
+                    </div>
+                </div>
+                
+                <a href="#contact" class="cta-button">限定資料を今すぐ請求</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 2. 問題提起 -->
+    <section class="problems">
+        <div class="container">
+            <h2>投資ビジネスでこんな失敗していませんか？</h2>
+            <p class="section-subtitle">多くの投資家が陥る3つの落とし穴</p>
+            
+            <div class="problems-grid">
+                <div class="problem-item">
+                    <div class="problem-icon">😰</div>
+                    <h3>運営に時間を取られる</h3>
+                    <p>「投資のつもりが結局自分で店を回している...」<br>スタッフ管理、予約対応、集客に追われて本業に支障が出ている</p>
+                </div>
+                <div class="problem-item">
+                    <div class="problem-icon">📉</div>
+                    <h3>競合が多すぎて収益が上がらない</h3>
+                    <p>「同業者ばかりで価格競争に巻き込まれる...」<br>飽和市場で差別化できず、期待した利益が出ない</p>
+                </div>
+                <div class="problem-item">
+                    <div class="problem-icon">💸</div>
+                    <h3>初期費用が高すぎる</h3>
+                    <p>「1000万円以上必要と言われた...」<br>高額な初期投資でリスクが大きすぎて踏み切れない</p>
+                </div>
+            </div>
+            <div class="section-cta">
+                <a href="#contact" class="cta-button">解決策を今すぐ確認</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. 解決策 -->
+    <section class="solution">
+        <div class="container">
+            <h2>その悩み、全て解決します！</h2>
+            <p class="section-subtitle">完全投資型だから実現できる究極のビジネスモデル</p>
+            
+            <div class="solution-highlight">
+                <h3>🎯 業界唯一！タイ古式×メンズエステの融合</h3>
+                <p>競合がほぼ存在しない独自のニッチ市場。ポータルサイトにも掲載されていない穴場案件だから、安定した集客と高収益を実現できます。</p>
+            </div>
+            
+            <div class="solution-grid">
+                <div class="solution-card">
+                    <div class="solution-icon">🤖</div>
+                    <h3>完全運営代行システム</h3>
+                    <p>採用・研修・予約対応・スタッフマネジメント・SNS運用まで、運営業務は100%本部が代行。あなたは投資するだけで毎月20万円の収益を受け取れます。</p>
+                    <div class="benefit-highlight">ベネフィット：完全不労所得を実現</div>
+                </div>
+                <div class="solution-card">
+                    <div class="solution-icon">💎</div>
+                    <h3>競合ゼロのニッチ市場</h3>
+                    <p>タイ古式マッサージとメンズエステを融合した業界初のコンセプト。現在11店舗全店が初月から黒字を達成する驚異的な成功率です。</p>
+                    <div class="benefit-highlight">ベネフィット：確実な収益を保証</div>
+                </div>
+                <div class="solution-card">
+                    <div class="solution-icon">🚀</div>
+                    <h3>低リスク・高リターン</h3>
+                    <p>初期費用300万円（自己資金100万円〜）で月20万円の安定収益。1年3ヶ月で初期費用を完全回収し、その後は純利益を享受できます。</p>
+                    <div class="benefit-highlight">ベネフィット：安心の投資回収</div>
+                </div>
+            </div>
+            
+            <div class="section-cta">
+                <a href="#contact" class="cta-button">詳細なビジネスモデル資料請求</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. 口コミ -->
+    <section class="testimonials">
+        <div class="container">
+            <h2>オーナー様の成功事例</h2>
+            <p class="section-subtitle">実際に月20万円以上の収益を得ているオーナー様の声</p>
+            
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        本当に何もしなくていいんです。開業3ヶ月目から安定して月25万円の収益が入ってきます。本部の運営代行システムが完璧で、私は月1回の売上報告を受けるだけ。これまで色々な投資をしてきましたが、これが一番確実で安定しています。
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">田</div>
+                        <div class="author-info">
+                            <h4>田中オーナー様</h4>
+                            <div class="business-info">開業1年目・東京都渋谷区</div>
+                            <div class="revenue-highlight">月収25万円達成</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        競合がいないニッチ市場というのは本当でした。開業初月から黒字で、今では安定して月22万円の利益が出ています。スタッフの採用から教育まで全て本部がやってくれるので、まさに不労所得です。将来的には複数店舗展開も考えています。
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">佐</div>
+                        <div class="author-info">
+                            <h4>佐藤オーナー様</h4>
+                            <div class="business-info">開業8ヶ月目・大阪府大阪市</div>
+                            <div class="revenue-highlight">月収22万円達成</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        自己資金120万円で始めて、15ヶ月で初期投資を回収しました。タイ古式マッサージとメンズエステの組み合わせが新しく、お客様の満足度も高いです。本部のマーケティングサポートも充実していて、集客に困ったことがありません。
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">鈴</div>
+                        <div class="author-info">
+                            <h4>鈴木オーナー様</h4>
+                            <div class="business-info">開業1年6ヶ月目・愛知県名古屋市</div>
+                            <div class="revenue-highlight">投資回収完了</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="section-cta">
+                <a href="#contact" class="cta-button">成功オーナーの詳細事例を確認</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. 強み -->
+    <section class="strengths">
+        <div class="container">
+            <h2>選ばれる5つの強み</h2>
+            <p class="section-subtitle">なぜ11店舗全てが初月黒字を達成できるのか</p>
+            
+            <div class="strengths-grid">
+                <div class="strength-card">
+                    <span class="strength-number">0競合</span>
+                    <div class="strength-title">競合がいないニッチ市場</div>
+                    <p>タイ古式×メンズエステの独自コンセプト。ポータルサイト未掲載の穴場案件で競合を気にせず安定経営が可能です。</p>
+                </div>
+                
+                <div class="strength-card">
+                    <span class="strength-number">100%</span>
+                    <div class="strength-title">本部運営代行</div>
+                    <p>採用・研修・予約対応・スタッフマネジメント・SNS運用まで全て本部が代行。オーナー様は投資するだけです。</p>
+                </div>
+                
+                <div class="strength-card">
+                    <span class="strength-number">2年</span>
+                    <div class="strength-title">着実な実績</div>
+                    <p>2年前から着実に店舗数を増加。全11店舗が初月から黒字を達成する確かな実績があります。</p>
+                </div>
+                
+                <div class="strength-card">
+                    <span class="strength-number">1000万円</span>
+                    <div class="strength-title">将来の譲渡価値</div>
+                    <p>安定した収益基盤により、将来的に1000万円以上での店舗譲渡も可能。出口戦略も万全です。</p>
+                </div>
+                
+                <div class="strength-card">
+                    <span class="strength-number">資格不要</span>
+                    <div class="strength-title">誰でも参加可能</div>
+                    <p>特別な資格や経験は一切不要。自己資金100万円があれば誰でも始められる投資型ビジネスです。</p>
+                </div>
+            </div>
+            
+            <div class="section-cta">
+                <a href="#contact" class="cta-button">強みの詳細を確認</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. 最終申し込み -->
+    <section class="final-cta" id="contact">
+        <div class="container">
+            <h2>今すぐ始めませんか？</h2>
+            <div class="urgency">🔥 先着10名様限定募集中！</div>
+            <p style="font-size: 1.3rem; margin-bottom: 2rem;">ニッチ市場のため店舗数に限りがあります。この機会を逃すと次回募集まで半年以上お待ちいただく可能性があります。</p>
+            
+            <div class="investment-breakdown">
+                <h3>💰 初期費用内訳（合計300万円）</h3>
+                <div class="investment-item">
+                    <span>加盟金</span>
+                    <span>200万円</span>
+                </div>
+                <div class="investment-item">
+                    <span>店舗契約金</span>
+                    <span>約50万円</span>
+                </div>
+                <div class="investment-item">
+                    <span>店舗備品</span>
+                    <span>約30万円</span>
+                </div>
+                <div class="investment-item">
+                    <span>広告・求人費</span>
+                    <span>約20万円</span>
+                </div>
+                <div class="investment-total">
+                    <div class="investment-item">
+                        <span><strong>合計金額</strong></span>
+                        <span><strong>300万円</strong></span>
+                    </div>
+                </div>
+                <p style="margin-top: 1rem; font-size: 1.1rem; color: #f39c12;">
+                    <strong>自己資金100万円からOK！</strong><br>
+                    残り200万円は提携金融機関での融資サポートあり
+                </p>
+            </div>
+            
+            <div class="guarantee">
+                <h3>🛡️ 安心の成功保証制度</h3>
+                <p><strong>開業から6ヶ月間、月20万円の収益を保証</strong><br>
+                万が一達成できない場合は、不足分を本部が補填いたします。リスクゼロで始められます。</p>
+            </div>
+            
+            <div class="contact-form">
+                <form id="contactForm">
+                    <div class="form-group">
+                        <label for="name">お名前 *</label>
+                        <input type="text" id="name" name="name" required placeholder="山田 太郎">
+                    </div>
+                    <div class="form-group">
+                        <label for="email">メールアドレス *</label>
+                        <input type="email" id="email" name="email" required placeholder="example@email.com">
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">電話番号 *</label>
+                        <input type="tel" id="phone" name="phone" required placeholder="090-1234-5678">
+                    </div>
+                    <div class="form-group">
+                        <label for="age">年齢層</label>
+                        <select id="age" name="age">
+                            <option value="">選択してください</option>
+                            <option value="20s">20代</option>
+                            <option value="30s">30代</option>
+                            <option value="40s">40代</option>
+                            <option value="50s">50代</option>
+                            <option value="60s">60代以上</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="investment">投資可能額（自己資金）</label>
+                        <select id="investment" name="investment">
+                            <option value="">選択してください</option>
+                            <option value="100">100万円〜200万円</option>
+                            <option value="200">200万円〜300万円</option>
+                            <option value="300">300万円〜500万円</option>
+                            <option value="over500">500万円以上</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="experience">投資・経営経験</label>
+                        <select id="experience" name="experience">
+                            <option value="">選択してください</option>
+                            <option value="none">なし</option>
+                            <option value="some">少しあり</option>
+                            <option value="experienced">豊富</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">ご質問・ご要望</label>
+                        <textarea id="message" name="message" rows="4" placeholder="融資サポートについて詳しく知りたい、個別相談を希望するなど、お気軽にお聞かせください"></textarea>
+                    </div>
+                    <button type="submit" class="form-submit">今すぐ限定資料請求・個別相談申込み</button>
+                </form>
+            </div>
+            
+            <p style="font-size: 0.9rem; opacity: 0.8; margin-top: 1rem;">
+                ※資料請求は完全無料です。しつこい営業は一切いたしません。<br>
+                ※個人情報は厳重に管理し、資料送付以外の目的では使用いたしません。
+            </p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 タイ古式マッサージ×メンズエステ フランチャイズ本部. All rights reserved.</p>
+            <p style="margin-top: 0.5rem; font-size: 0.8rem; opacity: 0.7;">
+                運営会社：株式会社〇〇 | 所在地：東京都〇〇区〇〇 | 電話：03-〇〇〇〇-〇〇〇〇
+            </p>
+        </div>
+    </footer>
+
+    <script>
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+
+        // Form submission with enhanced validation
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            // Collect form data
+            const formData = new FormData(this);
+            const data = Object.fromEntries(formData);
+            
+            // Enhanced validation
+            if (!data.name || !data.email || !data.phone) {
+                alert('お名前、メールアドレス、電話番号は必須入力項目です。');
+                return;
+            }
+            
+            // Email validation
+            const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+            if (!emailRegex.test(data.email)) {
+                alert('正しいメールアドレスを入力してください。');
+                return;
+            }
+            
+            // Phone validation (basic)
+            const phoneRegex = /^[\d-]+$/;
+            if (!phoneRegex.test(data.phone)) {
+                alert('正しい電話番号を入力してください（数字とハイフンのみ）。');
+                return;
+            }
+            
+            // Simulate form submission
+            const submitButton = this.querySelector('.form-submit');
+            const originalText = submitButton.textContent;
+            submitButton.textContent = '送信中...';
+            submitButton.disabled = true;
+            
+            // Simulate API call
+            setTimeout(() => {
+                alert('お申込みありがとうございます！\n\n限定資料を48時間以内にお送りいたします。\n個別相談のご希望がある場合は、3営業日以内にお電話にてご連絡させていただきます。\n\n※迷惑メールフォルダもご確認ください。');
+                this.reset();
+                submitButton.textContent = originalText;
+                submitButton.disabled = false;
+            }, 2000);
+        });
+
+        // Add animation on scroll
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, observerOptions);
+
+        // Observe all cards and items
+        document.querySelectorAll('.solution-card, .problem-item, .testimonial-card, .strength-card').forEach(el => {
+            el.style.opacity = '0';
+            el.style.transform = 'translateY(30px)';
+            el.style.transition = 'all 0.6s ease';
+            observer.observe(el);
+        });
+
+        // Counter animation for hero stats
+        const heroStats = document.querySelectorAll('.hero-stat-number');
+        const animateHeroNumber = (element, target, suffix = '') => {
+            const duration = 2000;
+            const isMonthly = target === '20万円';
+            const isPercentage = target === '100%';
+            const numericTarget = isMonthly ? 20 : isPercentage ? 100 : parseInt(target);
+            const step = numericTarget / (duration / 16);
+            let current = 0;
+            
+            const timer = setInterval(() => {
+                current += step;
+                if (current >= numericTarget) {
+                    current = numericTarget;
+                    clearInterval(timer);
+                }
+                
+                if (isMonthly) {
+                    element.textContent = Math.floor(current) + '万円';
+                } else if (isPercentage) {
+                    element.textContent = Math.floor(current) + '%';
+                } else if (target === '15ヶ月') {
+                    element.textContent = Math.floor(current) + 'ヶ月';
+                } else if (target === '11店舗') {
+                    element.textContent = Math.floor(current) + '店舗';
+                } else {
+                    element.textContent = Math.floor(current) + suffix;
+                }
+            }, 16);
+        };
+
+        // Trigger hero stats animation when hero section is visible
+        const heroObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    const targets = ['20万円', '15ヶ月', '11店舗', '100%'];
+                    heroStats.forEach((el, index) => {
+                        animateHeroNumber(el, targets[index]);
+                    });
+                    heroObserver.unobserve(entry.target);
+                }
+            });
+        }, { threshold: 0.5 });
+
+        heroObserver.observe(document.querySelector('.hero'));
+
+        // Add floating animation to urgency badge
+        const urgencyBadge = document.querySelector('.urgency');
+        if (urgencyBadge) {
+            setInterval(() => {
+                urgencyBadge.style.animation = 'none';
+                setTimeout(() => {
+                    urgencyBadge.style.animation = 'blink 2s ease-in-out infinite';
+                }, 10);
+            }, 5000);
+        }
+    </script>
+</body>
+</html>
